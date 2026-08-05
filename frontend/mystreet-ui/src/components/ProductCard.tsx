@@ -1,0 +1,2 @@
+import {Link} from "react-router-dom";import type {Product} from "../types/models";
+export default function ProductCard({product}:{product:Product}){return <article className="card"><img src={product.imageUrl} alt={product.name}/><div className="card-body"><p className="eyebrow">{product.brand}</p><h3>{product.name}</h3><p className="muted">Sizes {product.sizes.join(", ")}</p><div className="row"><strong>${product.price.toFixed(2)}</strong><Link className="button small" to={`/products/${product.id}`}>View</Link></div></div></article>}

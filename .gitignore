@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/TestResults/
+**/coverage/
+.vs/
+.vscode/
+.DS_Store
+*.user
+*.suo
+.env.local
